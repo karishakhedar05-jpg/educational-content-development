@@ -1,0 +1,28 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Yoga\anaconda3\envs\ag10_env\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Yoga\educational-content-development
+plugins: anyio-4.16.0, langsmith-0.18.0
+collecting ... collected 19 items
+
+tests/test_validators.py::test_01_valid_learning_objectives PASSED       [  5%]
+tests/test_validators.py::test_02_vague_learning_objective PASSED        [ 10%]
+tests/test_validators.py::test_03_empty_objective_list PASSED            [ 15%]
+tests/test_validators.py::test_04_invalid_objective_input PASSED         [ 21%]
+tests/test_validators.py::test_05_mixed_valid_and_invalid_objectives PASSED [ 26%]
+tests/test_validators.py::test_06_complete_educational_content PASSED    [ 31%]
+tests/test_validators.py::test_07_empty_content PASSED                   [ 36%]
+tests/test_validators.py::test_08_missing_required_content_section PASSED [ 42%]
+tests/test_validators.py::test_09_short_but_structurally_complete_content PASSED [ 47%]
+tests/test_validators.py::test_10_valid_mcq_question PASSED              [ 52%]
+tests/test_validators.py::test_11_valid_short_answer_question PASSED     [ 57%]
+tests/test_validators.py::test_12_empty_quiz PASSED                      [ 63%]
+tests/test_validators.py::test_13_mcq_with_missing_options PASSED        [ 68%]
+tests/test_validators.py::test_14_short_answer_without_model_answer PASSED [ 73%]
+tests/test_validators.py::test_15_duplicate_quiz_questions PASSED        [ 78%]
+tests/test_validators.py::test_16_quiz_with_correct_expected_question_count PASSED [ 84%]
+tests/test_validators.py::test_17_quiz_with_fewer_questions_than_expected PASSED [ 89%]
+tests/test_validators.py::test_18_quiz_with_more_questions_than_expected PASSED [ 94%]
+tests/test_validators.py::test_19_invalid_expected_question_count PASSED [100%]
+
+============================= 19 passed in 0.72s ==============================
